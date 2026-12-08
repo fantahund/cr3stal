@@ -1,16 +1,16 @@
 plugins {
     id("java")
-    id("net.fabricmc.fabric-loom") version "1.17.20" apply false
+    id("net.fabricmc.fabric-loom") version "1.19.7" apply false
     id("net.neoforged.moddev") version "2.0.147" apply false
     id("net.minecraftforge.gradle") version "7.0.17" apply false
 }
 
-extra["minecraftVersion"] = "26.3"
+extra["minecraftVersion"] = "26.4"
 extra["modVersion"] = "1.1.0"
-extra["fabricLoaderVersion"] = "0.19.5"
-extra["fabricApiVersion"] = "0.160.5+26.3"
-extra["neoforgeVersion"] = "26.3.0.0-beta"
-extra["forgeVersion"] = "66.0.0"
+extra["fabricLoaderVersion"] = "0.20.1"
+extra["fabricApiVersion"] = "0.169.2+26.4"
+extra["neoforgeVersion"] = "26.4.0.0-beta"
+extra["forgeVersion"] = "66.0.3"
 
 extra["fullVersion"] = "${extra["minecraftVersion"]}-${extra["modVersion"]}"
 
