@@ -5,10 +5,10 @@ plugins {
     id("net.minecraftforge.gradle") version "7.0.17" apply false
 }
 
-extra["minecraftVersion"] = "26.4"
+extra["minecraftVersion"] = "26.4.1"
 extra["modVersion"] = "1.1.0"
 extra["fabricLoaderVersion"] = "0.20.1"
-extra["fabricApiVersion"] = "0.169.2+26.4"
+extra["fabricApiVersion"] = "0.169.5+26.4.1"
 extra["neoforgeVersion"] = "26.4.0.0-beta"
 extra["forgeVersion"] = "66.0.3"
 
